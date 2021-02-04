@@ -1,4 +1,4 @@
-# Do you want to transition into a product management role?# 
+# Do you want to transition into a product management role? # 
 
 At times many of us may feel that we are stuck in a profession, in a job role, or in an organization that is not for us. It may feel like it is not our true calling. 
 
